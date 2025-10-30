@@ -156,13 +156,20 @@ Classe main :
 
 
 ###  Informations d’un Enseignant Chercheur :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/907cef58-df20-4473-a68f-7bcebf2adcf6" />
 ### Employé Polyvalent : 
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/345c9235-ec09-498d-b39e-718ee99aac0d" />
 ###  Système d’Utilisateurs Avancé :
-
+##### Choix = 1 :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/eec924cb-05ca-47ee-bbbd-beded985a944" />
+##### Choix = 2 :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/3ea1b218-f347-42d9-993f-e6c54d8e6772" />
+##### Choix = 3 ou 4 ou 5:
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/946f21c6-a80f-47be-a297-51ed2548b71e" />
+##### Choix = 0 :
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/6896af3e-aff4-4d73-bba5-b56d743466ee" />
 ### Véhicule Hybride :
-
+- <img width="480" height="504" alt="image" src="https://github.com/user-attachments/assets/04b058e7-0bc1-4db6-9810-3ff552965e89" />
 ## 💡 Concepts Practiced
 
 - Héritage multiple et résolution d’ambiguïtés
